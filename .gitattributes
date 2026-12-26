@@ -3,3 +3,8 @@
 *.png binary
 *.jpg binary
 *.onnx binary
+*.f3d binary
+*.[sS][tT][eE][pP] binary
+*.[sS][tT][pP] binary
+*.[sS][tT][lL] binary
+*.3mf binary

@@ -9,3 +9,5 @@ spotify_token.json
 .cache/
 spotify_token.json.tmp
 spotify_lab-*.jsonl
+# Other people's CAD models
+cad/reference/
